@@ -1,4 +1,4 @@
-Twistpanel — Tescilli Yazılım Lisansı (Proprietary Software License)
+Twistpanel — Kapalı Kaynak Ücretsiz Kullanım Lisansı (Proprietary Freeware License)
 Telif Hakkı (c) 2026 Twistpanel. Tüm hakları saklıdır. (All Rights Reserved.)
 
 BU YAZILIM AÇIK KAYNAK DEĞİLDİR (THIS SOFTWARE IS NOT OPEN SOURCE).
@@ -8,24 +8,28 @@ BU YAZILIM AÇIK KAYNAK DEĞİLDİR (THIS SOFTWARE IS NOT OPEN SOURCE).
    tüm ilgili varlıkları telif hakkı sahibine ait tescilli ve kapalı kaynaklı yazılımdır.
    Kaynak kodu kamuya açık değildir.
 
-2. İzin Verilmeyen Kullanımlar
-   Telif hakkı sahibinin önceden yazılı izni veya geçerli bir ticari lisans sözleşmesi
-   olmaksızın aşağıdaki işlemler yasaktır:
-   - Yazılımı kopyalamak, yeniden dağıtmak, alt lisanslamak, kiralamak veya satmak;
+2. Ücretsiz ve Sınırsız Kullanım İzni
+   Bu sürüm, kişisel veya ticari amaçlarla dilediğiniz sayıda sunucuda, hesap veya
+   site sınırı olmaksızın ÜCRETSİZ olarak indirilebilir, kurulabilir ve kullanılabilir.
+   Bu kullanım izni telif hakkının devri anlamına gelmez.
+
+3. Kısıtlamalar (İzin Verilmeyen Kullanımlar)
+   Telif hakkı sahibinin önceden yazılı izni olmaksızın aşağıdaki işlemler yasaktır:
+   - Yazılımı kendi ürününüz gibi yeniden markalamak, yeniden dağıtmak, alt lisanslamak,
+     kiralamak veya satmak;
    - İkili dosyalar üzerinde tersine mühendislik (reverse engineering), kaynak koda
-     dönüştürme (decompilation) veya değiştirme yapmak;
+     dönüştürme (decompilation), yamalama veya değiştirme yapmak;
    - Telif hakkı, marka veya lisans bildirimlerini kaldırmak ya da değiştirmek.
 
-3. İzin Verilen Kullanım
-   Bu depodaki resmi GitHub Releases üzerinden yayımlanan derlenmiş sürümler yalnızca
-   telif hakkı sahibinin yazılı izni veya geçerli lisans koşulları çerçevesinde
-   değerlendirme ve yetkili sunucularda kullanım amacıyla indirilebilir.
+4. Gelecek Sürümler
+   Telif hakkı sahibi, gelecek sürümlerde veya ek özelliklerde ücretli/ticari lisans
+   paketleri sunma ve lisans koşullarını yeni sürümler için güncelleme hakkını saklı tutar.
 
-4. Garanti Reddi
+5. Garanti Reddi
    Yazılım "OLDUĞU GİBİ" (AS IS), açık veya zımni hiçbir garanti olmaksızın sunulur.
    Kullanımdan doğabilecek doğrudan veya dolaylı zararlardan telif hakkı sahibi sorumlu
    tutulamaz.
 
-5. Marka Hakları
+6. Marka Hakları
    "Twistpanel" adı ve logosu üzerindeki tüm haklar saklıdır; yazılı izin olmadan
    kullanılamaz.

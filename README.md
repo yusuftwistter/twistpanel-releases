@@ -1,11 +1,11 @@
 # Twistpanel
 
-![Lisans: Kapalı Kaynak — Tüm Hakları Saklıdır](https://img.shields.io/badge/Lisans-Kapal%C4%B1%20Kaynak%20(T%C3%BCm%20Haklar%C4%B1%20Sakl%C4%B1d%C4%B1r)-red)
+![Lisans: Kapalı Kaynak — Ücretsiz Sınırsız Kullanım](https://img.shields.io/badge/Lisans-Kapal%C4%B1%20Kaynak%20(%C3%9Ccretsiz%20S%C4%B1n%C4%B1rs%C4%B1z)-teal)
 ![Hedef Sistem: Debian 13 (trixie)](https://img.shields.io/badge/Sistem-Debian%2013%20(trixie)-blue)
 
 Hafif, güvenlik öncelikli, Rust ile geliştirilmiş tek ikililik **hosting yönetim paneli**.
 
-> **Kapalı Kaynak Bildirimi:** Bu depo yalnızca **Twistpanel**'in resmi derlenmiş sürümlerini ([Releases](https://github.com/yusuftwistter/twistpanel-releases/releases)), sürüm notlarını, dokümantasyonu ve hata bildirimlerini içerir. Kaynak kodu kapalıdır; tüm hakları saklıdır ([LICENSE](LICENSE)).
+> **Lisans ve Kullanım:** Twistpanel **kapalı kaynaklı** bir yazılımdır ancak bu sürüm **ücretsiz ve sınırsız kullanım** (hesap/site/sunucu sınırı yok) ile sunulur. Bu depo yalnızca resmi derlenmiş sürümleri ([Releases](https://github.com/yusuftwistter/twistpanel-releases/releases)), sürüm notlarını, dokümantasyonu ve hata bildirimlerini içerir; tüm hakları saklıdır ([LICENSE](LICENSE)).
 
 ---
 
